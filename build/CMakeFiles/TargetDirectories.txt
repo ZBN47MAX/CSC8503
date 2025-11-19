@@ -1,0 +1,7 @@
+B:/Github/CSC8503/build/CMakeFiles/ALL_BUILD.dir
+B:/Github/CSC8503/build/CMakeFiles/ZERO_CHECK.dir
+B:/Github/CSC8503/build/NCLCoreClasses/CMakeFiles/NCLCoreClasses.dir
+B:/Github/CSC8503/build/CSC8503CoreClasses/CMakeFiles/CSC8503CoreClasses.dir
+B:/Github/CSC8503/build/CSC8503/CMakeFiles/CSC8503.dir
+B:/Github/CSC8503/build/GLTFLoader/CMakeFiles/GLTFLoader.dir
+B:/Github/CSC8503/build/OpenGLRendering/CMakeFiles/OpenGLRendering.dir

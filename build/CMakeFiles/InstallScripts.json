@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"B:/Github/CSC8503/build/cmake_install.cmake",
+		"B:/Github/CSC8503/build/NCLCoreClasses/cmake_install.cmake",
+		"B:/Github/CSC8503/build/CSC8503CoreClasses/cmake_install.cmake",
+		"B:/Github/CSC8503/build/CSC8503/cmake_install.cmake",
+		"B:/Github/CSC8503/build/GLTFLoader/cmake_install.cmake",
+		"B:/Github/CSC8503/build/OpenGLRendering/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
